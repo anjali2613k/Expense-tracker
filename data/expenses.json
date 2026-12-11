@@ -1,0 +1,22 @@
+{
+    "budget": 10000.0,
+    "expenses": [
+        {
+            "type": "RecurringExpense",
+            "expense_id": 1,
+            "title": "Dinner",
+            "amount": 143.0,
+            "category": "Food",
+            "expense_date": "2026-10-13",
+            "frequency": "Daily"
+        },
+        {
+            "type": "Expense",
+            "expense_id": 2,
+            "title": "Bus pass",
+            "amount": 800.0,
+            "category": "Travel",
+            "expense_date": "2026-10-15"
+        }
+    ]
+}
