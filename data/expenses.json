@@ -17,6 +17,15 @@
             "amount": 800.0,
             "category": "Travel",
             "expense_date": "2026-10-15"
+        },
+        {
+            "type": "RecurringExpense",
+            "expense_id": 3,
+            "title": "Dinner",
+            "amount": 120.0,
+            "category": "Food",
+            "expense_date": "2026-10-20",
+            "frequency": "Daily"
         }
     ]
 }

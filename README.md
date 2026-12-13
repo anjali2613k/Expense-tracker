@@ -136,6 +136,21 @@ TOTAL                                                       749.00
 
 ---
 
+## 🖼️ Screenshots
+
+### Main Menu and View All Expenses
+![Menu and view all](screenshots/01_menu_view_all.png)
+
+### Adding an Expense (with input validation)
+![Add expense](screenshots/02_add_expense.png)
+
+### Search and Permanent Data Saving
+![Search and saved data](screenshots/03_search_saved.png)
+
+### Category Summary and Monthly Report
+![Reports](screenshots/04_reports.png)
+
+---
 ## 🚀 Future Improvements
 
 - Graphical interface using Tkinter
